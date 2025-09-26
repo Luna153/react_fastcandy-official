@@ -1,0 +1,37 @@
+@import '../../mixins.scss';
+@import '../../variables.scss';
+@import '../../keyframes.scss';
+
+.section {
+
+    &_kv {
+        overflow-y: auto;
+        width: 100%;
+        min-height: 200vh;
+        background: url('/dd_bg/fastcandy.png') center no-repeat;
+        background-size: cover;
+        padding: 60px 0 0;
+        @media (max-width: 768px) {
+            min-height: 100vh;
+        }
+
+        &_title {
+            width: 80%;
+            padding-bottom: 20px;
+            margin: 0 auto;
+            font-size: 64px;
+            font-weight: bold;
+            line-height: 1;
+            color: var(--white-100);
+
+            @media (max-width: 768px) {
+                margin: 0;
+                padding: 0 vwm(25px) vwm(10px);
+                font-size: vwm(80px);
+                line-height: 1.5;
+            }
+        }
+
+    }
+
+}

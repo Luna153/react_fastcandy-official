@@ -1,0 +1,250 @@
+{
+  "header": {
+    "feature": "特色遊戲",
+    "service": "專業服務",
+    "aboutus": "關於我們",
+    "type": "產品介紹",
+    "typeDropdown": {
+      "all": "全部遊戲",
+      "tiger": "老虎機",
+      "fish": "捕魚機",
+      "street": "街機遊戲",
+      "poker": "棋牌"
+    },
+    "aboutGame": "關於遊戲",
+    "aboutDD": "關於DD"
+  },
+  "feature": {
+    "title": "特色遊戲",
+    "button": "更多遊戲"
+  },
+  "unveiling": {
+    "title": "最新上線"
+  },
+  "aboutus": {
+    "title": "關於我們",
+    "subtitle_1": "我們的終極目標是提供您最優質、",
+    "subtitle_2": "最精美的遊戲！",
+    "game": "遊戲",
+    "lang": "語言",
+    "support": "支援平台"
+  },
+  "service": {
+    "title": "專業服務",
+    "subtitle_1": "不只是專業，是超越期待的承諾！",
+    "card1": {
+      "title": "遊戲體驗",
+      "subtitle": "視覺震撼，樂趣無限",
+      "content": "我們提供多款人氣老虎機遊戲，從經典復古到創新主題，完美結合高畫質動畫與豐富音效，讓玩家沉浸在每一次旋轉的刺激中！"
+    },
+    "card2": {
+      "title": "遊戲串接",
+      "subtitle": "快速整合，無縫上線",
+      "content": "專業技術團隊提供高效API串接服務，支援多平台、多語系與客製化功能，助您輕鬆整合遊戲內容，加速上線時程！"
+    },
+    "card3": {
+      "title": "穩定RTP",
+      "subtitle": "公平機率，信心首選",
+      "content": "我們承諾穩定的回報率（RTP）設計，經過嚴格測試與第三方驗證，確保每場遊戲公平、公正，贏得玩家信任與長期支持。"
+    },
+    "card4": {
+      "title": "其他服務",
+      "subtitle": "站式支援，無後顧之憂",
+      "content": "從技術支援、客服系統建置，到行銷推廣建議，我們提供全方位合作服務，助您拓展市場、提升營收。"
+    }
+  },
+  "type": {
+    "title": "產品介紹"
+  },
+  "gameInfo": {
+    "title": "產品介紹",
+    "detail": "更多詳情",
+    "volatility": "波動率",
+    "rate": "返還率",
+    "win": "中獎倍率",
+    "demo": "試玩",
+    "stay": "敬請期待",
+    "allGame": "全部遊戲",
+    "type": "遊戲類型",
+    "mechanism": "遊戲機制",
+    "supportSystem": "支援系統",
+    "supportLanguage": "支援語言",
+    "language": "繁體中文 / 簡體中文 / English "
+  },
+  "IceLand": {
+    "title": "雪冰世界",
+    "type": "老虎機",
+    "listIcon": "/type/card/iceland.png",
+    "info": {
+      "risk": "高等",
+      "description": "踏入茫茫雪海，寒風呼嘯而過，前方等待著你的，或許是凶猛的野獸也可能是珍貴的寶藏。勇敢加入這場雪域探險，揭開冰封千年的祕密，挖掘埋藏在冰雪深處的秘寶！",
+      "mechanics": "只要連線中有包含百搭符號，獎金就會翻三倍！當出現雪屋符號三連線以上時，即可進入免費旋轉的獎金遊戲！您也可直接購買進入，免費旋轉中有機會獲得最高89991倍的獎勵。"
+    },
+    "banner": {
+      "title_1": "皓雪為引",
+      "title_2": "展開純白冒險",
+      "subtitle": "注意熊出沒！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/iceland.png",
+      "card_type": "老虎機、滾輪遊戲、2D 遊戲"
+    },
+    "feature": {
+      "textUrl": "/feature/text/iceland.png"
+    }
+  },
+  "PeachHuntingMonkey": {
+    "title": "打桃猴子",
+    "type": "捕魚機",
+    "listIcon": "/type/card/peachhuntingmonkey.png",
+    "info": {
+      "risk": "-",
+      "description": "登上瘋狂又危機四伏的桃猴島，一場驚心動魄的射擊冒險即將展開！面對成群結隊的猴子大軍，你將握緊武器，全力開火！捕獲強大稀有的猴王，成為真正的桃猴剋星，完成收藏圖鑑還可獲得豐厚獎勵！",
+      "mechanics": "在打桃猴子的世界裡，小心！樹上的桃子可能是猴子的偽裝！鎖定猴王有機會觸發免費遊戲，蒐集猴王圖鑑碎片，集滿即可獲得高額獎金！刺激的射擊挑戰等你來戰！"
+    },
+    "banner": {
+      "title_1": "突擊桃猴島",
+      "title_2": "火力全開跑",
+      "subtitle": "快來蒐集猴王圖鑑！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/peachhuntingmonkey.png",
+      "card_type": "捕魚機、射擊遊戲"
+    },
+    "feature": {
+      "textUrl": "/feature/text/peachhuntingmonkey.png"
+    }
+  },
+  "Mario": {
+    "title": "極速小瑪莉",
+    "type": "街機遊戲",
+    "listIcon": "/type/card/mario.png",
+    "info": {
+      "risk": "-",
+      "description": "回憶殺降臨，經典不敗，紅藍綠燈閃爍，熟悉的節奏再度響起！刺激翻倍，獎勵升級，小時候的快樂，現在也能玩到！童年記憶，小瑪莉轉不停，經典重啟，轉出好運！",
+      "mechanics": "經典重現・街機小瑪莉！下注圖標、旋轉轉盤，對中圖案立即贏得對應倍數獎金，樂趣加倍，驚喜不斷！選擇喜歡的圖標下注，預測正確就能獲獎，簡單、快速又刺激！"
+    },
+    "banner": {
+      "title_1": "一轉入魂",
+      "title_2": "經典再臨",
+      "subtitle": "小瑪莉全新開機！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/mario.png",
+      "card_type": "單人連線遊戲"
+    },
+    "feature": {
+      "textUrl": "/feature/text/mario.png"
+    }
+  },
+  "Mario2": {
+    "title": "小瑪莉2",
+    "type": "街機遊戲",
+    "listIcon": "/type/card/mario2.png",
+    "info": {
+      "risk": "-",
+      "description": "經典小瑪莉大升級，全新【倍數玩法】已經上線，中獎機會翻倍、獎金爽感再升級！現在就來轉出童年快樂，贏得更多、更刺激的獎勵！",
+      "mechanics": "街機小瑪莉升級【倍數玩法】登場！下注圖標、旋轉轉盤，對中圖案就能立即贏取對應倍數獎金！但精彩還不只如此——全新【倍數玩法】，成功預測左邊或右邊星星，即可一舉翻倍，爽快再升級！玩法簡單、刺激加倍，快來挑戰你的幸運極限！"
+    },
+    "banner": {
+      "title_1": "",
+      "title_2": "",
+      "subtitle": ""
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/mario2.png",
+      "card_type": "單人連線遊戲"
+    },
+    "feature": {
+      "textUrl": "/feature/text/mario2.png"
+    }
+  },
+  "PushBars": {
+    "title": "推筒子",
+    "type": "棋牌",
+    "listIcon": "/type/card/pushbars.png",
+    "info": {
+      "risk": "-",
+      "description": "最強推筒子火熱登場！選順門、開天門、踩地門，三門齊發，財運滾滾來！三門齊開，順天順地，好運連發！",
+      "mechanics": "順門、天門、地門，三門任你挑！比莊家點數高就贏雙倍！看準走勢，精準下注，下注越準，賺得越狠！三門齊押莊家全賠，豪運一擊帶你翻盤！"
+    },
+    "banner": {
+      "title_1": "",
+      "title_2": "",
+      "subtitle": ""
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/pushbars.png",
+      "card_type": "棋牌遊戲"
+    },
+    "feature": {
+      "textUrl": "/feature/text/pushbars.png"
+    }
+  },
+  "BullBull": {
+    "title": "百人牛牛",
+    "type": "棋牌",
+    "listIcon": "/type/card/bullbull.png",
+    "info": {
+      "risk": "-",
+      "description": "最強最好玩的妞妞遊戲正式登場！牛轉乾坤，就在此刻！下好離手，妞妞連開不間斷，百牛招財，獎金拿到手軟！",
+      "mechanics": "四聖獸神力加持，助你一搏成神！下注、開牌、比大小，瞬間改寫勝負！只要牌型勝過莊家，豐厚獎金立刻入袋！看準時機，掌握走勢，讓勝利變得輕而易舉！"
+    },
+    "banner": {
+      "title_1": "",
+      "title_2": "",
+      "subtitle": ""
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/bullbull.png",
+      "card_type": "棋牌遊戲"
+    },
+    "feature": {
+      "textUrl": "/feature/text/bullbull.png"
+    }
+  },
+  "JiSuTianJiu": {
+    "title": "極速天九",
+    "type": "棋牌",
+    "listIcon": "/type/card/jisutianjiu.png",
+    "info": {
+      "risk": "-",
+      "description": "最強鬥牌遊戲，天九震撼登場！皇牌在手，誰與爭鋒！百家爭鋒，豪傑齊聚，賭上尊榮，贏盡天下！",
+      "mechanics": "初門、川門、尾門，自由押注盡展策略。細察牌局變化，謹慎布局，贏取穩健收益！牌型勝過莊家即可贏得獎金！看準局勢三門皆押，成就逆轉勝機！"
+    },
+    "banner": {
+      "title_1": "",
+      "title_2": "",
+      "subtitle": ""
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/jisutianjiu.png",
+      "card_type": "棋牌遊戲"
+    },
+    "feature": {
+      "textUrl": "/feature/text/jisutianjiu.png"
+    }
+  },
+  "FastCandy": {
+    "title": "極速糖果",
+    "type": "老虎機",
+    "listIcon": "/type/card/fastcandy.png",
+    "info": {
+      "risk": "高等",
+      "description": "史上最快！糖果連消 Slot 機火速來襲！\n加押模式，刺激倍增，挑戰你的極限！ \n無限連消，獎金狂飆，爽快不停歇！",
+      "mechanics": "從最左軸開始，任意連續軸出現相同符號即可連線！\n消除黃金圖標，立即生成百搭符號，連線狂飆！\n免費遊戲中，所有獎金翻倍，一不小心就贏大獎！"
+    },
+    "banner": {
+      "title_1": "糖果狂飆",
+      "title_2": "挑戰速度極限",
+      "subtitle": "甜蜜飛馳不停歇!"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/fastcandy.png",
+      "card_type": "老虎機、滾輪遊戲、2D 遊戲"
+    },
+    "feature": {
+      "textUrl": "/feature/text/fastcandy.png"
+    }
+  }
+}

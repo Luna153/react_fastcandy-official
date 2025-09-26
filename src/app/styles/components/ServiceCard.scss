@@ -1,0 +1,133 @@
+@import '../mixins.scss';
+@import '../keyframes.scss';
+
+// @import '../variables.scss';
+
+// .section {
+//     &_service {
+.service {
+    &_card {
+        position: relative;
+        margin: 60px 20px 0;
+        aspect-ratio: 26/36;
+        width: 340px;
+        padding: 60px 30px;
+        border: 2.5px solid var(--blue-middle);
+        border-radius: 15px;
+        box-shadow: 0 4px 50px rgba(255, 255, 255, 0.1);
+        transition: 4s ease-out;
+
+        @media (max-width: 768px) {
+            border-radius: vwm(30px);
+            border-width: vwm(5px);
+            margin: vwm(20px) auto;
+            // @include size(100%, vwm(700px));
+            width: 100%;
+            padding: vwm(80px) vwm(50px);
+        }
+
+        &:hover{
+            transform: scale(1.02);
+        }
+        &_bg {
+            position: absolute;
+            background: var(--gradient-bg);
+            border-radius: 11.5px;
+            transition: all 0.4s;
+            filter: blur(2px);
+            inset: 1.5px;
+            z-index: -1;
+            opacity: 0.6;
+            box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+            background: linear-gradient(-40deg, #242a39 0%, #414b61 40%, #586583 45%, #414b61 50%, #242a39 100%);
+            animation: gradient 4s linear infinite;
+            background-size: 600% 600%;
+
+            @media (max-width: 1440px) {
+                border-radius: vw(20px);
+            }
+
+            @media (max-width: 768px) {
+                border-radius: vwm(22px);
+                inset: vwm(5px);
+            }
+        }
+
+        &_title {
+            font-size: 30px;
+            font-weight: bold;
+            color: var(--golden-primary);
+            white-space: pre-line;
+
+            @media (max-width: 768px) {
+                font-size: vwm(56px);
+            }
+        }
+
+        &_subtitle {
+            font-size: 18px;
+            font-weight: bold;
+            color: #aaa;
+            margin-top: 15px;
+            white-space: pre-line;
+
+            @media (max-width: 768px) {
+                margin-top: vwm(10px);
+                font-size: vwm(30px);
+            }
+        }
+
+        &_info {
+            font-size: 18px;
+            margin-top: 40px;
+            text-align: left;
+            line-height: 1.8;
+
+            @media (max-width: 768px) {
+                font-size: vwm(32px);
+                margin-top: vwm(50px);
+            }
+        }
+
+        &::before,
+        &::after {
+            content: '';
+            position: absolute;
+            @include size(40px, 40px);
+            background: url('/dd_icon/main.png') no-repeat center center;
+            background-size: contain;
+
+            @media (max-width: 768px) {
+                @include size(vwm(55px), vwm(55px));
+
+            }
+        }
+
+        &::before {
+            top: 10px;
+            left: 10px;
+            transform: rotate(-90deg);
+
+            @media (max-width: 768px) {
+                top: vwm(15px);
+                left: vwm(20px);
+
+            }
+        }
+
+        &::after {
+            right: 10px;
+            bottom: 10px;
+            transform: rotate(90deg);
+
+            @media (max-width: 768px) {
+                bottom: vwm(15px);
+                right: vwm(20px);
+
+            }
+        }
+    }
+}
+
+//     }
+// }

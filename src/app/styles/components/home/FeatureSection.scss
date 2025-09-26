@@ -1,0 +1,72 @@
+@import '../../mixins.scss';
+
+.section {
+    &_feature {
+        .feature {
+            @include flex-center();
+
+            .feature_swiper {
+                margin: vwm(20px) auto;
+
+                .swiper {
+                    &-slide {
+                        position: relative;
+                        background: transparent;
+                    }
+                }
+            }
+
+            &_image {
+                // @include size(500px, 380px);
+                // height: 500px;
+                width: 500px;
+                aspect-ratio: 500 / 380;
+                @include flex-center();
+                overflow: hidden;
+                margin: 60px auto;
+                cursor: pointer;
+                transition: all 0.1s ease;
+
+                @media (max-width: 1440px) {
+                    margin: vw(120px) auto;
+                    // @include size(vw(500px), vw(380px));
+                    width: vw(620px);
+                }
+
+                @media (max-width: 768px) {
+                    margin: vwm(100px) auto;
+                    width: vwm(700px);
+                }
+
+                @media (min-width: 769px) {
+                    &:hover {
+                        img {
+                            transition: transform 0.4s ease-in-out;
+
+                            &:first-child {
+                                transform: scale(0.6);
+                            }
+
+                            &:nth-child(2) {
+                                transform: scale(1.2);
+                            }
+
+                            &:last-child {
+                                transform: scale(1.15);
+                            }
+                        }
+                    }
+                }
+
+
+                img {
+                    @include size(100%, 100%);
+                    aspect-ratio: 430/360;
+                    position: absolute;
+                    object-fit: contain;
+                    transition: transform 0.4s ease;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,107 @@
+@import '../../mixins.scss';
+@import '../../variables.scss';
+@import '../../keyframes.scss';
+
+.gameSection {
+    margin: 0 auto;
+    width: 80%;
+    background: var(--white-100);
+    text-align: center;
+
+    min-height: 100vh;
+
+
+    &_text {
+        max-width: 920px;
+        margin: 0 auto;
+    }
+
+    &_title {
+        font-size: 40px;
+        margin-bottom: 30px;
+    }
+
+    &_desc {
+        font-size: 18px;
+    }
+
+    &_carousel {
+        max-width: 960px;
+        overflow: hidden;
+        margin: 0 auto;
+        display: flex;
+        height: 200px;
+
+        @media (max-width: 768px) {
+            height: vwm(200px);
+        }
+
+        >* {
+            flex: 0 0 100%;
+        }
+    }
+
+    &_cards {
+        display: flex;
+        gap: 20px;
+        padding-right: 20px;
+        will-change: transform;
+        animation: scrolling 20s linear infinite;
+
+    }
+
+    &_card {
+        aspect-ratio: 5/3;
+        width: 100%;
+        // height: 100px;
+        background: var(--gray-100);
+        border-radius: 8px;
+
+        // @media (max-width: 768px) {}
+
+        // animation: scrolling 2s ease infinite;
+    }
+
+    &_deco {
+        transition: all .5s ease;
+
+        .candy {
+            position: relative;
+
+            &:first-child {
+                left: -300px;
+                top: 100px;
+            }
+
+            &:nth-child(2) {
+                left: -350px;
+                top: 300px;
+            }
+
+            &:nth-child(3) {
+                left: -200px;
+                top: 500px;
+
+            }
+        }
+
+    }
+
+    &_button {
+        display: inline-block;
+        margin-top: 60px;
+        font-size: 20px;
+        padding: 8px 20px;
+        border: 1px solid var(--orange-100);
+        border-radius: 5px;
+        transition: .3s;
+
+        &:hover {
+            cursor: pointer;
+            ;
+            background: var(--orange-100);
+            color: var(--white-100);
+        }
+    }
+
+}

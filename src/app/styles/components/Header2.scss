@@ -1,0 +1,89 @@
+@import '../mixins.scss';
+@import '../variables.scss';
+@import '../keyframes.scss';
+
+.header {
+    position: fixed;
+    height: 60px;
+    width: 100%;
+    padding: 20px;
+    background: transparent;
+    z-index: 20;
+    // box-sizing: border-box;
+
+    &_scroll {
+        margin-top: -100px;
+        inset: 0;
+        height: 70px;
+        padding: 0 20px;
+        box-sizing: border-box;
+        border-radius: 8px;
+        background-color: hsla(0, 0%, 90%, 0.555);
+        // background-color: hsla(0, 0%, 100%, 0.603);
+        box-shadow: 0 13px 15px 0 rgba(0, 0, 0, .03);
+        backdrop-filter: blur(10px);
+        transition: all .5s ease;
+
+        &.active {
+            margin-top: 0px;
+        }
+
+        &_logo {
+            aspect-ratio: 3 / 1;
+            width: 120px;
+            cursor: pointer;
+            // height: 90%;
+
+            @media (max-width: 768px) {
+                // height: 50%;
+            }
+
+            img {
+                object-fit: cover;
+            }
+        }
+
+        &_tabs{
+            @media (max-width: 768px) {
+                gap: vwm(10px);
+            }
+        }
+        &_tab {
+            position: relative;
+            aspect-ratio: 1/1;
+            width: 40px;
+            cursor: pointer;
+            @media (max-width: 768px) {
+                width: vwm(60px);
+                padding: vwm(5px);
+            }
+            
+            &::before {
+                content: '';
+                position: absolute;
+                @include size(100%, 100%);
+                inset: 0;
+                border-radius: 50%;
+                transition: all .5s ease;
+                z-index: -1;
+            }
+            
+            &:hover {
+                &::before {
+                    background: #ffffffd7;
+                    filter: blur(2px);
+                }
+            }
+        }
+
+        &_hambutton {
+            background-color: var(--red-100);
+            color: var(--white-100);
+            padding: 8px;
+            border-radius: 4px;
+            @media (max-width: 768px) {
+                margin-left: vwm(20px);
+            }
+        }
+    }
+}

@@ -1,0 +1,268 @@
+{
+  "header": {
+    "feature": "特色游戏",
+    "service": "专业服务",
+    "aboutus": "关于我们",
+    "type": "产品介绍",
+    "typeDropdown": {
+      "all": "全部游戏",
+      "tiger": "老虎机",
+      "fish": "捕鱼机",
+      "street": "街机游戏",
+      "poker": "棋牌"
+    },
+    "aboutGame": "关于游戏",
+    "aboutDD": "关于DD"
+  },
+  "banner": {
+    "game1": {
+      "title_1": "皓雪为引",
+      "title_2": "展开纯白冒险",
+      "subtitle": "注意熊出没！"
+    },
+    "game2": {
+      "title_1": "突击桃猴岛",
+      "title_2": "火力全开跑",
+      "subtitle": "快来收集猴王图鉴！"
+    },
+    "game3": {
+      "title_1": "一转入魂",
+      "title_2": "经典再临",
+      "subtitle": "小玛莉全新开机！"
+    }
+  },
+  "feature": {
+    "title": "特色游戏",
+    "button": "更多游戏"
+  },
+  "unveiling": {
+    "title": "最新上线"
+  },
+  "aboutus": {
+    "title": "关于我们",
+    "subtitle_1": "我们的终极目标是为您提供最优质",
+    "subtitle_2": "最精美的游戏！",
+    "game": "游戏",
+    "lang": "语言",
+    "support": "支持平台"
+  },
+  "service": {
+    "title": "专业服务",
+    "subtitle_1": "不只是专业，是超越期待的承诺！",
+    "card1": {
+      "title": "游戏体验",
+      "subtitle": "视觉震撼，乐趣无限",
+      "content": "我们提供多款人气老虎机游戏，从经典复古到创新主题，完美结合高画质动画与丰富音效，让玩家沉浸在每一次旋转的刺激中！"
+    },
+    "card2": {
+      "title": "游戏串接",
+      "subtitle": "快速整合，无缝上线",
+      "content": "专业技术团队提供高效 API 串接服务，支持多平台、多语言与定制化功能，助您轻松整合游戏内容，加速上线进程！"
+    },
+    "card3": {
+      "title": "稳定 RTP",
+      "subtitle": "公平概率，信心首选",
+      "content": "我们承诺稳定的回报率（RTP）设计，经过严格测试与第三方验证，确保每场游戏公平、公正，赢得玩家信任与长期支持。"
+    },
+    "card4": {
+      "title": "其他服务",
+      "subtitle": "一站式支持，无后顾之忧",
+      "content": "从技术支持、客服系统建设，到营销推广建议，我们提供全方位合作服务，助您拓展市场、提升营收。"
+    }
+  },
+  "type": {
+    "title": "产品介绍"
+  },
+  "gameInfo": {
+    "title": "产品介绍",
+    "detail": "更多详情",
+    "volatility": "波动率",
+    "rate": "返还率",
+    "win": "中奖倍率",
+    "demo": "试玩",
+    "stay": "敬请期待",
+    "allGame": "全部游戏",
+    "type": "游戏类型",
+    "mechanism": "游戏机制",
+    "supportSystem": "支援系统",
+    "supportLanguage": "支援语言",
+    "language": "繁体中文 / 简体中文 / English "
+  },
+  "IceLand": {
+    "title": "雪冰世界",
+    "type": "老虎机",
+    "listIcon": "/type/card/iceland.png",
+    "info": {
+      "risk": "高等",
+      "description": "踏入茫茫雪海，寒风呼啸而过，前方等待着你的，或许是凶猛的野兽也可能是珍贵的宝藏。勇敢加入这场雪域探险，揭开冰封千年的秘密，挖掘埋藏在冰雪深处的秘宝！",
+      "mechanics": "只要连线中有包含百搭符号，奖金就会翻三倍！当出现雪屋符号三连线以上时，即可进入免费旋转的奖金游戏！您也可直接购买进入，免费旋转中有机会获得最高 89991 倍的奖励。"
+    },
+    "banner": {
+      "title_1": "皓雪为引",
+      "title_2": "展开纯白冒险",
+      "subtitle": "注意熊出没！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/iceland_cn.png",
+      "card_type": "老虎机、滚轮游戏、2D 游戏"
+    },
+    "feature": {
+      "textUrl": "/feature/text/iceland.png"
+    }
+  },
+  "PeachHuntingMonkey": {
+    "title": "打桃猴子",
+    "type": "捕鱼机",
+    "listIcon": "/type/card/peachhuntingmonkey.png",
+    "info": {
+      "risk": "-",
+      "description": "登上疯狂又危机四伏的桃猴岛，一场惊心动魄的射击冒险即将展开！面对成群结队的猴子大军，你将握紧武器，全力开火！捕获强大稀有的猴王，成为真正的桃猴克星，完成收藏图鉴还可获得丰厚奖励！",
+      "mechanics": "在打桃猴子的世界里，小心！树上的桃子可能是猴子的伪装！锁定猴王有机会触发免费游戏，收集猴王图鉴碎片，集满即可获得高额奖金！刺激的射击挑战等你来战！"
+    },
+    "banner": {
+      "title_1": "突击桃猴岛",
+      "title_2": "火力全开跑",
+      "subtitle": "快来收集猴王图鉴！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/peachhuntingmonkey.png",
+      "card_type": "捕鱼机、射击游戏"
+    },
+    "feature": {
+      "textUrl": "/feature/text/peachhuntingmonkey.png"
+    }
+  },
+  "Mario": {
+    "title": "极速小玛莉",
+    "type": "街机游戏",
+    "listIcon": "/type/card/mario_cn.png",
+    "info": {
+      "risk": "-",
+      "description": "回忆杀降临，经典不败，红蓝绿灯闪烁，熟悉的节奏再度响起！刺激翻倍，奖励升级，小时候的快乐，现在也能玩到！童年记忆，小玛莉转不停，经典重启，转出好运！",
+      "mechanics": "经典重现・街机小玛莉！下注图标、旋转转盘，对中图案立即赢得对应倍数奖金，乐趣加倍，惊喜不断！选择喜欢的图标下注，预测正确就能获奖，简单、快速又刺激！"
+    },
+    "banner": {
+      "title_1": "一转入魂",
+      "title_2": "经典再临",
+      "subtitle": "小玛莉全新开机！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/mario_cn.png",
+      "card_type": "单人连线游戏"
+    },
+    "feature": {
+      "textUrl": "/feature/text/mario_cn.png"
+    }
+  },
+  "Mario2": {
+    "title": "小玛莉2",
+    "type": "街机游戏",
+    "listIcon": "/type/card/mario2_cn.png",
+    "info": {
+      "risk": "-",
+      "description": "经典小玛莉大升级，全新【倍数玩法】已经上线，中奖机会翻倍、奖金爽感再升级！现在就来转出童年快乐，赢得更多、更刺激的奖励！",
+      "mechanics": "街机小玛莉升级【倍数玩法】登场！下注图标、旋转转盘，对中图案就能立即赢取对应倍数奖金！但精彩还不止如此——全新【倍数玩法】，成功预测左边或右边星星，即可一举翻倍，爽快再升级！玩法简单、刺激加倍，快来挑战你的幸运极限！"
+    },
+    "banner": {
+      "title_1": "经典再升级",
+      "title_2": "比倍更过瘾",
+      "subtitle": "挑战奖金新高峰！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/mario2_cn.png",
+      "card_type": "单人连线游戏"
+    },
+    "feature": {
+      "textUrl": "/feature/text/mario2_cn.png"
+    }
+  },
+  "PushBars": {
+    "title": "推筒子",
+    "type": "棋牌",
+    "listIcon": "/type/card/pushbars.png",
+    "info": {
+      "risk": "-",
+      "description": "最强推筒子火热登场！选顺门、开天门、踩地门，三门齐发，财运滚滚来！三门齐开，顺天顺地，好运连发！",
+      "mechanics": "顺门、天门、地门，三门任你挑！比庄家点数高就赢双倍！看准走势，精准下注，下注越准，赚得越狠！三门齐押庄家全赔，豪运一击带你翻盘！"
+    },
+    "banner": {
+      "title_1": "财源广进",
+      "title_2": "推出好运",
+      "subtitle": "白皮一对财神归位！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/pushbars_cn.png",
+      "card_type": "棋牌游戏"
+    },
+    "feature": {
+      "textUrl": "/feature/text/pushbars.png"
+    }
+  },
+  "BullBull": {
+    "title": "百人牛牛",
+    "type": "棋牌",
+    "listIcon": "/type/card/bullbull.png",
+    "info": {
+      "risk": "-",
+      "description": "最强最好玩的牛牛游戏正式登场！牛转乾坤，就在此刻！下好离手，牛牛连开不断，百牛招财，奖金拿到手软！",
+      "mechanics": "四圣兽神力加持，助你一搏成神！下注、开牌、比大小，瞬间改写胜负！只要牌型胜过庄家，丰厚奖金立刻入袋！看准时机，掌握走势，让胜利变得轻而易举！"
+    },
+    "banner": {
+      "title_1": "四圣助威",
+      "title_2": "百牛争锋",
+      "subtitle": "牛来运转赢好运！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/bullbull_cn.png",
+      "card_type": "棋牌游戏"
+    },
+    "feature": {
+      "textUrl": "/feature/text/bullbull.png"
+    }
+  },
+  "JiSuTianJiu": {
+    "title": "极速天九",
+    "type": "棋牌",
+    "listIcon": "/type/card/jisutianjiu_cn.png",
+    "info": {
+      "risk": "-",
+      "description": "最强斗牌游戏，天九震撼登场！皇牌在手，谁与争锋！百家争锋，豪杰齐聚，赌上荣耀，赢尽天下！",
+      "mechanics": "初门、川门、尾门，自由下注尽显策略。细察牌局变化，谨慎布局，赢取稳健收益！牌型胜过庄家即可赢得奖金！看准局势，三门皆押，成就逆转胜机！"
+    },
+    "banner": {
+      "title_1": "皇帝赐福",
+      "title_2": "万金从天降",
+      "subtitle": "一牌定江山！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/jisutianjiu_cn.png",
+      "card_type": "棋牌游戏"
+    },
+    "feature": {
+      "textUrl": "/feature/text/jisutianjiu_cn.png"
+    }
+  },
+    "FastCandy": {
+    "title": "极速糖果",
+    "type": "老虎机",
+    "listIcon": "/type/card/fastcandy.png",
+    "info": {
+      "risk": "高等",
+      "description": "史上最快！糖果连消 Slot 机火速来袭！加注模式，刺激倍增，挑战你的极限！无限连消，奖金狂飙，爽快不停歇！",
+      "mechanics": "从最左轴开始，任意连续轴出现相同符号即可连线！消除黄金图标，立即生成百搭符号，连线狂飙！免费游戏中，所有奖金翻倍，一不小心就赢大奖！"
+    },
+    "banner": {
+      "title_1": "糖果狂飙",
+      "title_2": "挑战速度极限",
+      "subtitle": "甜蜜飞驰不停歇！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/fastcandy.png",
+      "card_type": "老虎机、滚轮游戏、2D 游戏"
+    },
+    "feature": {
+      "textUrl": "/feature/text/fastcandy.png"
+    }
+  }
+
+}

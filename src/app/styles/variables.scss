@@ -1,0 +1,22 @@
+:root {
+    // --gradient-shadow: linear-gradient(90deg, #ff7b6a, #fff, #FF614C, rgba(224, 29, 29, .3));
+
+    // 美術
+    --gradient-bg: linear-gradient(to bottom, #414b61, #242a39);
+    --gradient-shadow: linear-gradient(90deg, #5fbef5, #fff, var(--blue-light), rgba(29, 146, 224, 0.3));
+
+    // --primary-color:
+    // --secondary-color:
+    --golden-primary: #fdf088;
+    --primary-bg: #161923;
+    --blue-dark: #414b61;
+    --blue-middle: #5d6b84;
+    --blue-light: #5fbef5;
+
+
+    --black-100: #000;
+    --gray-100: #808080;
+    --white-100: #fff;
+    --orange-100: #ff614c;
+    --red-100: #ff2d55;
+}

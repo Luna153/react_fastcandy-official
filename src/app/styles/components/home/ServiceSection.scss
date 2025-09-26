@@ -1,0 +1,56 @@
+@import '../../mixins.scss';
+
+
+.section {
+    &_service {
+
+        .service {
+            @include flex-center();
+
+            @media (max-width: 1440px) {
+                display: grid;
+                grid-template-columns: auto auto;
+            }
+
+            &_swiper {
+                max-width: 1280px;
+                padding: 60px 20px 40px !important;
+
+                @media (max-width: 768px) {
+                    max-width: 100%;
+                    padding: vwm(100px) vwm(40px) vwm(120px) !important;
+                }
+
+                .swiper {
+                    &-slide {
+                        background: transparent !important;
+                    }
+
+                    &-pagination-bullet {
+                        @include size(12px, 12px);
+                        border-radius: 50%;
+                        border: 3.2px solid var(--blue-light);
+                        transition: .4s;
+
+                        @media (max-width: 768px) {
+                            @include size(vwm(20px), vwm(20px));
+                            border: transparent;
+                            border-radius: vwm(20px);
+                            background: #ccc;
+                            margin: 0 vwm(8px)!important;
+                        }
+
+                        &-active {
+                            background: var(--blue-dark);
+
+                            @media (max-width: 768px) {
+                                width: vwm(80px);
+                                background: var(--blue-light);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

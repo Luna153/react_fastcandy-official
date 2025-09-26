@@ -1,0 +1,251 @@
+{
+  "header": {
+    "feature": "Feature",
+    "service": "Professional",
+    "aboutus": "About Us",
+    "type": "Products",
+    "typeDropdown": {
+      "all": "All",
+      "tiger": "Slots",
+      "fish": "Fishing",
+      "street": "Arcade",
+      "poker": "Poker"
+    },
+    "aboutGame": "About Games",
+    "aboutDD": "About DD"
+  },
+  "feature": {
+    "title": "Feature",
+    "button":"More"
+  },
+  "unveiling": {
+    "title": "New game"
+  },
+  "aboutus": {
+    "title": "About Us", 
+    "subtitle_1":"Our ultimate goal is to provide you with the highest quality \n",
+    "subtitle_2":"and most beautiful games！",
+    "game":"Game",
+    "lang":"Language",
+    "support":"Support Platform"
+  },
+  "service": {
+    "title": "Professional",
+    "subtitle_1":"More than professional — a promise beyond expectations.",
+    "card1":{
+      "title":"Gameplay \n Experience",
+      "subtitle":"Stunning visuals, endless fun.",
+      "content":"We offer popular slot games from classic to creative, with HD animation and rich sound for total immersion."
+    },
+    "card2":{
+      "title":"Game \n Integration",
+      "subtitle":"Fast setup, seamless launch.",
+      "content":"Our team delivers efficient API support across platforms, languages, and custom features."
+    },
+    "card3":{
+      "title":"Stable \n RTP",
+      "subtitle":"Fair odds, trusted choice.",
+      "content":"Guaranteed stable RTP, rigorously tested and third-party verified."
+    },
+    "card4":{
+      "title":"Other \n Services",
+      "subtitle":"One-stop support, \n worry-free.",
+      "content":"From tech and customer support to marketing advice — full-service solutions to boost your growth."
+    }
+  },
+  "type": {
+    "title": "Products"
+  },
+  "gameInfo": {
+    "title": "More details",
+    "detail": "More details",
+    "volatility": "Volatility",
+    "rate": "Rate",
+    "win": "Winning",
+    "demo": "Demo Play",
+    "stay": "Stay tuned",
+    "allGame": "All Game",
+    "type": "Game Type",
+    "mechanism": "Game Mechanism",
+    "supportSystem": "Support System",
+    "supportLanguage": "Supported Language",
+    "language": "Traditional Chinese / Simplified Chinese / English"
+  },
+  "IceLand": {
+      "title": "Ice Land",
+      "type": "Slot",
+      "listIcon": "/type/card/iceland_en.png",
+      "info": {
+        "risk": "Advanced",
+        "description": "Brave the snow-covered frontier where ferocious beasts roam and long-lost treasures lie buried. Only the bold will survive the cold and uncover the secrets sealed in ice ",
+        "mechanics": "As long as the winning line includes a wild symbol, the prize will be tripled！ When three or more Igloo symbols appear in a row, you’ll enter the free spins bonus game！You can also choose to buy your way in directly. During free spins, there’s a chance to win up to 89,991 times your reward."
+      },
+      "banner": {
+        "title_1": "Guided by the Falling Snow, \n",
+        "title_2": "Embark on a Pure White Adventure",
+        "subtitle": "Watch Out！ Bears Incoming！"
+      },
+      "detail": {
+        "phoneUrl": "/type/phone/iceland_en.png",
+        "card_type": "Slots、wheel games、2D games"
+      },
+      "feature": {
+        "textUrl": "/feature/text/iceland_en.png"
+      }
+  },
+  "PeachHuntingMonkey": {
+    "title": "Peach Hunting Monkey",
+    "type": "Fishing",
+    "listIcon": "/type/card/peachhuntingmonkey_en.png",
+    "info": {
+      "risk": "-",
+      "description": "Chaos awaits on Peach Monkey Island！ Blast through waves of wild monkeys, hunt rare Monkey Kings, complete your collection, and win rich rewards.",
+      "mechanics": "In the world of Peach Monkey battles, beware！ The peaches on the tree might be monkeys in disguise！Lock onto the Monkey King for a chance to trigger the free game. Collect Monkey King fragments—gather them all to earn big rewards！An exciting shooting challenge awaits your battle！"
+    },
+    "banner": {
+      "title_1": "Assault Peach Monkey Island \n",
+      "title_2": "Fire at Will",
+      "subtitle": "Hurry！ Complete the Monkey King Collection！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/peachhuntingmonkey_en.png",
+      "card_type": "Fishing、Shooting game"
+    },
+    "feature": {
+      "textUrl": "/feature/text/peachhuntingmonkey_en.png"
+    }
+  },
+  "Mario": {
+    "title": "Mario",
+    "type": "Arcade",
+    "listIcon": "/type/card/mario_en.png",
+    "info": {
+      "risk": "-",
+      "description": "The classic is back！ Flashing lights, familiar tunes, nonstop spins—relive the thrill of childhood fun with double excitement and boosted rewards.",
+      "mechanics": "Classic Revival — Arcade Mario！Place your bets on the icons and spin the wheel. Match the symbols to instantly win the corresponding multiplier prize — double the fun and endless surprises！Choose your favorite icons to bet on, and win if your prediction is correct. Simple, fast, and exciting！"
+    },
+    "banner": {
+      "title_1": "One Spin to Rule \n",
+      "title_2": "The Classic Returns",
+      "subtitle": "New Spin on a Classic！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/mario_en.png",
+      "card_type": "single player game"
+    },
+    "feature": {
+      "textUrl": "/feature/text/mario_en.png"
+    }
+  },
+  "Mario2": {
+    "title": "Mario2",
+    "type": "Arcade",
+    "listIcon": "/type/card/mario2_en.png",
+    "info": {
+      "risk": "-",
+      "description": "Mari gets a massive upgrade with Multiplier Mode！ More chances to win, more thrilling prizes—spin for joy and unlock the luck of your childhood.",
+      "mechanics": "Arcade Mario levels up with the all-new Multiplier Mode！Place your bets on icons and spin the wheel — hit the matching symbols to instantly win the corresponding multiplier prize！ But that’s not all—With the brand-new Multiplier Mode, correctly predicting the star on the left or right doubles your winnings in one go, taking the thrill even higher！Simple to play and twice as exciting — come test your luck to the limit！"
+    },
+    "banner": {
+      "title_1": "Classic Upgrade \n",
+      "title_2": "Double for More Thrill",
+      "subtitle": "Climb to New Prize Heights！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/mario2_en.png",
+      "card_type": "single player game"
+    },
+    "feature": {
+      "textUrl": "/feature/text/mario2_en.png"
+    }
+  },
+  "PushBars": {
+    "title": "Push Bars",
+    "type": "Poker",
+    "listIcon": "/type/card/pushbars_en.png",
+    "info": {
+      "risk": "-",
+      "description": "Push Bars heats up the table！Pick your gate, bet them all — luck flows, riches roll！Triple gates, triple fate — win with heaven and earth on your side！",
+      "mechanics": "Heaven, Earth, or Middle — pick your gate！Beat the Banker’s score and double your stake！Read the trend, place it right — the sharper your bet, the bigger your bite！Go all in on all three gates — Banker loses, you dominate！"
+    },
+    "banner": {
+      "title_1": "Let the riches roll in \n",
+      "title_2": "Kickstart your luck",
+      "subtitle": "Double White Tiles,the God of Wealth returns！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/pushbars_en.png",
+      "card_type": "Poker and Card Game"
+    },
+    "feature": {
+      "textUrl": "/feature/text/pushbars_en.png"
+    }
+  },
+  "BullBull": {
+    "title": "Bull Bull",
+    "type": "Poker",
+    "listIcon": "/type/card/bullbull_en.png",
+    "info": {
+      "risk": "-",
+      "description": "The best Bull Bull game is here！Bull Power Turns the Tables — This Is Your Moment！Bet now, nonstop Bull Bull action！A hundred bulls charge in — and the winnings won't stop！",
+      "mechanics": "Empowered by the Four Sacred Beasts — Rise to Glory！Place your bets, reveal your hand, and turn the tide in an instant！Beat the dealer and claim rich rewards with every win.Time it right, read the trends, and victory comes with ease！"
+    },
+    "banner": {
+      "title_1": "Four Saints Empower You, \n",
+      "title_2": "Hundred Bulls Battle for Riches！",
+      "subtitle": "When the Bull Turns, Luck Returns！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/bullbull_en.png",
+      "card_type": "Poker and Card Game"
+    },
+    "feature": {
+      "textUrl": "/feature/text/bullbull_en.png"
+    }
+  },
+  "JiSuTianJiu": {
+    "title": "JiSu Tian Jiu",
+    "type": "Poker",
+    "listIcon": "/type/card/jisutianjiu_en.png",
+    "info": {
+      "risk": "-",
+      "description": "The ultimate card battle — Tian jiu arrives with a bang！With the royal card in hand, who dares to challenge?Champions clash, heroes gather—bet your honor, conquer all！",
+      "mechanics": "Chumen, Chuanmen, and Weimen—bet freely to showcase your strategy.Carefully observe the game flow, plan cautiously, and earn steady returns.Beat the dealer’s hand to win your prize！Bet on all three gates at the right moment to create your comeback opportunity！"
+    },
+    "banner": {
+      "title_1": "The Emperor's Blessing, \n",
+      "title_2": "A Rain of Wealth from the Heavens.",
+      "subtitle": "One card decides the throne！"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/jisutianjiu_en.png",
+      "card_type": "Poker and Card Game"
+    },
+    "feature": {
+      "textUrl": "/feature/text/jisutianjiu_en.png"
+    }
+  },
+    "FastCandy": {
+    "title": "Fast Candy",
+    "type": "Slots",
+    "listIcon": "/type/card/fastcandy.png",
+    "info": {
+      "risk": "Advanced",
+      "description": "Fastest Ever! Candy Cascade Slot Hits at Lightning Speed!\nBoost Mode Activated – Thrills Multiply, Dare to Test Your Limits!\nEndless Cascades, Soaring Rewards, Nonstop Fun!",
+      "mechanics": "Start from the leftmost reel—matching symbols on consecutive reels anywhere will form a win!Clear Golden Icons to instantly generate Wilds and supercharge your combos!During Free Games, all prizes are doubled—hit big before you even realize it!"
+    },
+    "banner": {
+      "title_1": "Candy Rush",
+      "title_2": "Challenge the Limits of Speed",
+      "subtitle": "Sweet Rush, Never Stop!"
+    },
+    "detail": {
+      "phoneUrl": "/type/phone/fastcandy.png",
+      "card_type": "Slots、wheel games、2D games"
+    },
+    "feature": {
+      "textUrl": "/feature/text/fastcandy.png"
+    }
+  }
+
+}

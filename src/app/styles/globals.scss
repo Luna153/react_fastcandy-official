@@ -1,0 +1,449 @@
+@import './mixins.scss';
+@import './variables.scss';
+@import './keyframes.scss';
+
+
+// @import "@fortawesome/fontawesome-free/css/all.min.css";
+// @import "~bootstrap/scss/bootstrap";
+@import "tailwindcss";
+
+
+@font-face {
+  font-family: 'Sans-serif';
+  src: url('/font/Sans-serif.woff2') format('opentype');
+}
+
+@font-face {
+  font-family: 'dinCondensed';
+  src: url('/font/dinCondensed.woff2') format('opentype');
+}
+
+@font-face {
+  font-family: 'Barlow-normal';
+  src: url('/font/Barlow-normal-400.woff2') format('opentype');
+}
+
+@font-face {
+  font-family: 'BoxLight';
+  src: url('/font/BoxLight.woff2') format('opentype');
+}
+// @font-face {
+//   font-family: 'Barlow-normal-500';
+//   src: url('/font/Barlow-normal-500.woff2') format('opentype');
+// }
+
+// @font-face {
+//   font-family: 'Barlow-normal-700';
+//   src: url('/font/Barlow-normal-700.woff2') format('opentype');
+// }
+
+@font-face {
+  font-family: 'glowSansMedium';
+  src: url('/font/GlowSansTC-Normal-Medium.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'glowSansHeavy';
+  src: url('/font/GlowSansTC-Normal-Heavy.otf') format('opentype');
+}
+
+
+
+html {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+body {
+  margin: 0;
+  // background: #fff;
+  // background: var(--white-100);
+  background-color: transparent;
+  color: #3e3e3e;
+  font-family: 'Barlow-normal';
+  // font-weight: 700;
+  // color: #eee;
+
+  // font-family: 'Noto Sans TC', sans-serif;
+  overflow: auto;
+  /* 保留滾動功能 */
+  // scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE 10+ */
+  scroll-behavior: smooth;
+}
+
+body a {
+  text-decoration: none;
+  color: #fff;
+}
+
+
+// 字型
+.sans-serif {
+  font-family: Sans-serif;
+}
+
+.dinCondensed {
+  font-family: 'dinCondensed';
+}
+
+.barlow-400 {
+  font-family: 'Barlow-normal-400';
+  font-weight: 400;
+}
+
+.barlow-500 {
+  font-family: 'Barlow-normal-500';
+  font-weight: 500;
+}
+
+.barlow-700 {
+  font-family: 'Barlow-normal-700';
+  font-weight: 700;
+}
+
+.glowSans-700 {
+  font-family: 'glowSansMedium', sans-serif;
+}
+
+.glowSans-900 {
+  font-family: 'glowSansHeavy', sans-serif;
+}
+
+// 文字顏色
+.t-black-100 {
+  color: var(--black-100);
+}
+
+.t-orange-100 {
+  color: var(--orange-100);
+}
+
+
+// .noto-400 {
+//   font-family: var(--font-noto-sans), sans-serif;
+// }
+
+// .noto-900 {
+//   font-family: var(--font-noto-sans), sans-serif;
+//   font-weight: 900;
+// }
+
+// .cacus-400 {
+//   font-family: 'Cactus Classical Serif', sans-serif;
+// }
+
+// 共用元件
+.wrap__inner {
+  max-width: 1520px;
+  padding: 0 48px;
+  margin: 0 auto;
+
+  @media (max-width: 1440px) {
+    max-width: vw(1800px);
+  }
+
+  @media (max-width: 768px) {
+    max-width: vwm(700px);
+    padding: 0 20px;
+  }
+}
+
+// 共用元件
+.section {
+  padding: 120px 0;
+
+  @media (max-width: 768px) {
+    padding: vwm(250px) 0;
+  }
+
+  &_title {
+    @include flex-center();
+    font-family: 'glowSansMedium';
+    font-size: 40px;
+    font-weight: bold;
+
+    @media (max-width: 1440px) {
+      font-size: 35px;
+    }
+
+    @media (max-width: 768px) {
+      font-size: vwm(60px);
+    }
+
+    &::before,
+    &::after {
+      content: "";
+      background: url('/dd_icon/main.png') no-repeat center center;
+      background-size: contain;
+      display: block;
+      aspect-ratio: 25 / 28;
+      // @include size(35px, 40px);
+      // width: 40px;
+      height: 40px;
+      // margin: 0 10px;
+      // top: 16%;
+
+      @media (max-width: 1440px) {
+        @include size(35px, 35px);
+      }
+
+      @media (max-width: 768px) {
+        @include size(vwm(55px), vwm(55px));
+      }
+    }
+
+    &::after {
+      transform: scaleX(-1);
+    }
+
+    span {
+      padding: 0 15px;
+
+      @media (max-width: 768px) {
+        padding: 0 vwm(20px);
+      }
+    }
+  }
+
+  &_title_en {
+    font-family: 'glowSansMedium';
+
+    font-size: 20px;
+    color: #aaa;
+
+    @media (max-width: 768px) {
+      font-size: vwm(30px);
+      margin-top: vwm(5px);
+    }
+  }
+
+  &_subtitle {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 22px;
+    white-space: pre-line;
+
+    @media (max-width: 768px) {
+      font-size: vwm(30px);
+      margin: vwm(50px) auto 0;
+      max-width: 80%;
+
+
+      span {
+        color: #eee;
+        display: block;
+        line-height: 1.5;
+      }
+    }
+  }
+
+  &_button {
+    position: relative;
+    @include flex-center();
+    padding: 10px 0;
+    background: var(--blue-light);
+    // border: 5px solid #5fbef5;
+    border-radius: 30px;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+    min-width: 140px;
+    max-width: 160px;
+    font-size: 20px;
+    transition: .4s;
+    overflow: hidden;
+
+    &::before {
+      content: '';
+      position: absolute;
+      background: var(--blue-light);
+      width: 120%;
+      height: 100%;
+      left: -10%;
+      transform: skew(30deg);
+      transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+    }
+
+    &:hover {
+      background: var(--blue-dark);
+
+      // border-color: var(--blue-dark);
+      &::before {
+        transform: translate3d(100%, 0, 0);
+      }
+
+      span {
+        color: #fff;
+      }
+    }
+
+
+    @media (max-width: 768px) {
+      // justify-content: space-around;
+      border-radius: vwm(40px);
+      min-width: vwm(140px);
+      max-width: vwm(220px);
+      padding: vwm(15px) vwm(15px);
+      font-size: vwm(28px);
+    }
+
+    span {
+      position: relative;
+      color: #fff;
+      // mix-blend-mode: difference;
+    }
+
+    a {
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    &-right {
+      position: relative;
+      left: 50%;
+      transform: translateX(-50%);
+
+      svg {
+        position: relative;
+        // font-size: 20px;
+        aspect-ratio: 20/12.5;
+        // @include size(auto, 16px);
+        height: 16px;
+        margin-left: 5px;
+
+        @media (max-width: 768px) {
+          // @include size(auto, vwm(24px));
+          height: vwm(30px);
+          // margin-left: vwm(10px);
+        }
+      }
+    }
+
+    &-up {
+      svg {
+        position: relative;
+        aspect-ratio: 12.5/20;
+        @include size(10px, auto);
+        margin-right: 8px;
+
+        @media (max-width: 768px) {
+          @include size(vwm(16px), auto);
+          margin-right: 4px;
+        }
+      }
+    }
+  }
+
+  &_tabs {
+    margin-top: 60px;
+    display: flex;
+    @include flex-center();
+    flex-wrap: wrap;
+    gap: 32px;
+
+    // @media (max-width: 1024px) {
+    //   gap: vw(25px);
+    // }
+
+    @media (max-width: 768px) {
+      // gap: vwm(20px); // 4個遊戲
+      gap: vwm(30px); // 5個遊戲 小版2排
+      margin-top: vwm(35px);
+      // padding-inline: vwm(60px);
+    }
+  }
+
+  &_tab {
+    padding: 15px 0;
+    width: 140px;
+    font-size: 22px;
+    text-align: center;
+    border-radius: 40px;
+    border: 1px solid transparent;
+
+    line-height: 1;
+    transition: 0.2s;
+    cursor: pointer;
+    position: relative;
+
+    @media (max-width: 1440px) {
+      // width: vw(240px);
+      // width: vw(250px);
+      width: clamp(100px, 10vw, 150px);
+      border-radius: vw(65px);
+      padding: vw(30px) 0;
+      // font-size: vw(28px);
+      font-size: clamp(18px, 1.6vw, 1.6vw);
+    }
+
+    @media (max-width: 768px) {
+      width: vwm(200px);
+      font-size: vwm(32px);
+      padding: vwm(26px) vwm(30px);
+      border-radius: vwm(45px);
+      border-color: var(--blue-dark);
+    }
+
+    &:hover {
+      border-color: var(--blue-dark);
+      color: var(--blue-light);
+
+      // background-color: #8e9ec0;
+      // background-color:  var(--blue-light);
+      // -webkit-box-shadow: 10px 10px 99px 6px rgba(76, 201, 240, 1);
+      // -moz-box-shadow: 10px 10px 99px 6px rgba(76, 201, 240, 1);
+      // box-shadow: 10px 10px 99px 6px rgba(76, 201, 240, 1);
+
+      // -webkit-box-shadow: 10px 10px 99px 6px var(--blue-light);
+      // -moz-box-shadow: 10px 10px 99px 6px var(--blue-light);
+      // box-shadow: 10px 10px 99px 6px var(--blue-light);
+
+
+
+    }
+
+    &.active {
+      color: #fff;
+      border: 1px solid #8e9ec0;
+
+      &::before {
+        content: '';
+        position: absolute;
+        inset: 0px;
+        background: #8e9ec080;
+        border-radius: 30px;
+        filter: blur(2px);
+        z-index: -1;
+      }
+    }
+  }
+
+}
+
+// Swiper套件原始樣式: 不要修改!
+.swiper {
+  width: 100%;
+  height: 100%;
+
+  &-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}

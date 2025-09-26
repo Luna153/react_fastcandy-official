@@ -1,0 +1,210 @@
+// 卡片滑動
+@keyframes scrolling {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes slideUp {
+
+    // banner 標題文字
+    0% {
+        opacity: 0;
+        transform: translateY(120px)
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+@keyframes bannerActorSlideUp {
+
+    // banner actor 小版
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 60px)
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(-50%, 0)
+    }
+}
+
+@keyframes slideLeft {
+
+    // banner actor
+    0% {
+        opacity: 0;
+        transform: translateX(120px)
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0)
+    }
+}
+
+@keyframes gradient {
+
+    // 專業服務 卡片背景
+    0% {
+        background-position: 100% 100%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+@keyframes transparency {
+
+    // banner actor
+    0% {
+        opacity: 0;
+        // transform: translateX(120px)
+    }
+
+    100% {
+        opacity: 1;
+        // transform: translateX(0)
+    }
+}
+
+@keyframes glowPulse {
+
+    // 遊戲詳情 iphone光暈閃爍效果
+    0% {
+        opacity: 0.6;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    100% {
+        opacity: 0.6;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    /* 往上漂浮 */
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+
+
+// @keyframes slideIn {
+//     0% {
+//         opacity: 0.2;
+//         transform: translateX(0%);
+//     }
+
+//     100% {
+//         opacity: 1;
+//         transform: translateX(120%);
+//     }
+// }
+
+// @keyframes slideUp {
+//     0% {
+//         opacity: 0.2;
+//         transform: translateY(20%);
+//     }
+
+//     100% {
+//         opacity: 1;
+//         transform: translateY(-20%);
+//     }
+// }
+
+// @keyframes scroll-right {
+//     0% {
+//         transform: translateX(-50%);
+//     }
+
+//     100% {
+//         transform: translateX(0%);
+//     }
+// }
+
+// @keyframes scroll-left {
+//     0% {
+//         transform: translateX(0%);
+//     }
+
+//     100% {
+//         transform: translateX(-50%);
+//     }
+// }
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gradientShadow {
+    0% {
+        background-position: 0 0;
+        // --angle: 0deg,
+        transform: rotate(0deg);
+    }
+
+    50% {
+        background-position: 100% 0;
+        // --angle: 360deg,
+        // transform: rotate(360deg);
+    }
+
+    100% {
+        background-position: 0 0;
+        // --angle: 0deg,
+        // transform: rotate(0deg);
+    }
+}
+
+@keyframes img-scroll-right {
+    0% {
+        transform: translateX(-800%);
+    }
+
+    100% {
+        transform: translateX(0%);
+    }
+}
+
+@keyframes img-scroll-left {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-800%);
+    }
+}

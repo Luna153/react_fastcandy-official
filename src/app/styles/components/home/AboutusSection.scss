@@ -1,0 +1,388 @@
+@import '../../mixins.scss';
+
+.section {
+    &_aboutus {
+        position: relative;
+        height: 1200px;
+        overflow: hidden;
+
+        @media (max-width:1440px) {
+            height: vw(2000px);
+        }
+
+        @media (max-width:768px) {
+            height: vwm(1400px);
+        }
+
+        .section_title {
+            margin-top: 60px;
+
+            @media (max-width:1440px) {
+                // margin-top: vw(100px);
+            }
+
+            @media (max-width:768px) {
+                margin-top: vwm(160px);
+            }
+        }
+
+        &_bg {
+            position: relative;
+
+            img {
+                &:first-child {
+                    position: absolute;
+                    max-width: 1920px;
+                    height: auto;
+                    left: 50%;
+                    transform: translate(-50%);
+                    top: -40px;
+                    z-index: -1;
+
+                    @media (max-width:1440px) {
+                        max-width: 100%;
+                        top: vw(500px);
+                    }
+
+                    @media (max-width:768px) {
+                        max-width: 100%;
+                        top: vwm(650px);
+                    }
+                }
+
+                &:nth-child(2) {
+                    position: absolute;
+                    max-width: 1920px;
+                    height: auto;
+                    left: 50%;
+                    transform: translate(-50%);
+                    z-index: -1;
+
+                    @media (max-width:1440px) {
+                        max-width: 100%;
+                    }
+                }
+
+            }
+
+            .decobox {
+                // position: absolute;
+                display: contents;
+
+                >* {
+                    position: absolute;
+                }
+
+                &_star {
+                    background: url('/aboutUs/icon-1.png') no-repeat center;
+                    aspect-ratio: 83/86;
+                    background-size: contain;
+                }
+
+                &_coin {
+                    background: url('/aboutUs/icon-2.png') no-repeat center;
+                    aspect-ratio: 115/116;
+                    background-size: contain;
+
+                }
+
+                &_diamond {
+                    background: url('/aboutUs/icon-3.png') no-repeat center;
+                    aspect-ratio: 95/139;
+                    background-size: contain;
+
+                }
+
+                &_brick {
+                    background: url('/aboutUs/icon-4.png') no-repeat center;
+                    aspect-ratio: 112/69;
+                    background-size: contain;
+
+                }
+
+                > :first-child {
+                    background: url('/aboutUs/ribbon-1.png') center no-repeat;
+                    background-size: contain;
+                    aspect-ratio: 196/253;
+                    width: 140px;
+                    top: -100px; // 原始位置
+                    left: calc(50% - 425px);
+                    animation: float 3s ease-in-out infinite;
+
+                    @media (max-width: 1440px) {
+                        width: vw(160px);
+                        // top: vw(-150px);
+                        left: calc(50% - #{vw(350px)});
+                    }
+
+                    @media (max-width: 768px) {
+                        width: vwm(100px);
+                        left: calc(50% - #{vwm(200px)});
+                        animation: none;
+                    }
+                }
+
+                > :nth-child(2) {
+                    background: url('/aboutUs/ribbon-2.png') center no-repeat;
+                    background-size: contain;
+                    aspect-ratio: 141/159;
+                    width: 100px;
+                    // top: -100px;
+                    top: -60px; // 原始位置
+                    right: calc(50% - 400px);
+                    animation: float 2.5s ease-in-out infinite;
+
+                    @media (max-width: 1440px) {
+                        width: vw(120px);
+                        // top: vw(60px);
+                        right: calc(50% - #{vw(350px)});
+                    }
+
+                    @media (max-width: 768px) {
+                        width: vwm(80px);
+                        top: vwm(60px);
+                        right: calc(50% - #{vwm(200px)});
+                        animation: none;
+                    }
+                }
+
+                > :nth-child(3) {
+                    background: url('/aboutUs/ribbon-3.png') center no-repeat;
+                    background-size: contain;
+                    aspect-ratio: 442/397;
+                    width: 300px;
+                    top: 300px; // 原始位置
+                    right: calc(50% - 660px);
+                    animation: float 4s ease-in-out infinite;
+
+                    @media (max-width: 1440px) {
+                        width: vw(400px);
+                        top: vw(550px);
+                        right: calc(50% - #{vw(860px)});
+                    }
+
+                    @media (max-width: 768px) {
+                        width: vwm(200px);
+                        top: vwm(150px);
+                        animation: none;
+                    }
+                }
+
+                > :nth-child(4) {
+                    // star
+                    width: 50px;
+                    top: -40px; // 原始位置
+                    left: calc(50% - 750px);
+                    transform: rotate(-15deg);
+
+                    @media (max-width: 1440px) {
+                        width: vw(60px);
+                        top: vw(-20px);
+                        left: calc(50% - #{vw(750px)});
+                    }
+
+                    @media (max-width: 768px) {
+                        width: vwm(60px);
+                        top: vwm(60px);
+                        left: calc(50% - #{vwm(360px)});
+                    }
+
+                }
+
+                > :nth-child(5) {
+                    // coin
+                    width: 40px;
+                    top: 200px; // 原始位置
+                    left: calc(50% - 765px);
+                    transform: scaleX(-1);
+                    animation: float 3s ease-in-out infinite;
+
+                    @media (max-width: 1440px) {
+                        width: vw(60px);
+                        top: vw(300px);
+                        left: calc(50% - #{vw(800px)});
+                    }
+
+
+                    @media (max-width: 768px) {
+                        display: none;
+                    }
+
+                }
+
+                > :nth-child(6) {
+                    // diamond
+                    width: 40px;
+                    top: 100px; // 原始位置
+                    left: calc(50% - 550px);
+                    animation: float 4s ease-in-out infinite;
+
+                    @media (max-width: 1440px) {
+                        width: vw(60px);
+                        top: vw(150px);
+                        left: calc(50% - #{vw(500px)});
+                    }
+
+                    @media (max-width: 768px) {
+                        width: vwm(30px);
+                        top: vwm(280px);
+                        left: calc(50% - #{vwm(280px)});
+                        animation: none;
+                    }
+
+
+                }
+
+                > :nth-child(7) {
+                    // coin
+                    display: none;
+                    width: 40px;
+                    top: 200px;
+                    left: calc(50% - 170px);
+                    animation: float 2.5s ease-in-out infinite;
+
+                    @media (max-width: 1440px) {
+                        width: vw(40px);
+                        left: calc(50% - #{vw(170px)});
+                    }
+
+                    @media (max-width: 768px) {
+                        width: vwm(45px);
+                        animation: none;
+                    }
+
+                }
+
+                > :nth-child(8) {
+                    // diamond
+                    width: 40px;
+                    top: 40px;
+                    right: calc(50% - 650px);
+                    transform: rotate(160deg);
+                    animation: float 3s ease-in-out infinite;
+
+                    @media (max-width: 1440px) {
+                        width: vw(60px);
+                        top: vw(-130px);
+                        // transform: rotate(90deg);
+                        right: calc(50% - #{vw(600px)});
+                    }
+
+                    @media (max-width: 768px) {
+                        display: none;
+                    }
+
+
+                }
+
+                > :nth-child(9) {
+                    // star
+                    width: 50px;
+                    top: 80px; // 原始位置
+                    right: calc(50% - 480px);
+
+                    @media (max-width: 1440px) {
+                        width: vw(60px);
+                        right: calc(50% - #{vw(830px)});
+                    }
+
+                    @media (max-width: 768px) {
+                        width: vwm(40px);
+                    }
+                }
+
+                > :nth-child(10) {
+                    // brick
+                    width: 80px;
+                    top: 450px; // 原始位置
+                    right: calc(50% - 680px);
+                    animation: float 4s ease-in-out infinite;
+
+                    @media (max-width: 1440px) {
+                        width: vw(80px);
+                        top: vw(250px);
+                        right: calc(50% - #{vw(580px)});
+                    }
+
+                    @media (max-width: 768px) {
+                        display: none;
+                    }
+                }
+            }
+        }
+
+        .aboutus {
+            @include flex-center();
+            max-width: 800px;
+            margin: 20px auto 0;
+
+            @media (max-width: 1440px) {
+                margin: vw(80px) auto vw(50px);
+            }
+
+            @media (max-width: 768px) {
+                margin: vwm(80px) 0 vwm(50px);
+            }
+
+            &_card {
+                position: relative;
+                text-align: center;
+                flex: 1;
+
+                @media (max-width: 1440px) {
+                    max-width: vw(500px);
+                }
+
+                &::after {
+                    content: "";
+                    position: absolute;
+                    top: 30%;
+                    transform: translateY(-50%);
+                    right: 0;
+                    @include size(1px, 60px);
+                    background: #eee;
+
+                    @media (max-width: 1440px) {
+                        height: vw(80px);
+                    }
+                }
+
+                &:last-child {
+                    &::after {
+                        display: none;
+                    }
+                }
+
+                &_title {
+                    font-size: 50px;
+                    font-weight: bold;
+
+                    @media (max-width: 1440px) {
+                        font-size: vw(70px);
+                    }
+
+                    @media (max-width: 768px) {
+                        font-size: vwm(60px);
+                    }
+                }
+
+                &_info {
+                    margin-top: 12px;
+                    color: #eee;
+                    font-size: 18px;
+                    min-height: 100px;
+
+                    @media (max-width: 1440px) {
+                        margin-top: vw(20px);
+                        font-size: vw(45px);
+                    }
+
+                    @media (max-width: 768px) {
+                        margin-top: vwm(20px);
+                        font-size: vwm(30px);
+                    }
+                }
+            }
+        }
+    }
+}
